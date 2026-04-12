@@ -1,7 +1,7 @@
 name: Build EmuELEC Amlogic-ng
 
 on:
-  workflow_dispatch: # Pozwala na ręczne uruchomienie przyciskiem
+  workflow_dispatch:
 
 jobs:
   build:
@@ -15,7 +15,6 @@ jobs:
       - name: Install All Dependencies
         run: |
           sudo apt update
-          # Łączymy: Oficjalne EmuELEC + CI Fixes + Fixy z logów (Perl/Fonts)
           sudo apt install -y gcc make git unzip wget xz-utils libsdl2-dev \
           libsdl2-mixer-dev libfreeimage-dev libfreetype6-dev libcurl4-openssl-dev \
           rapidjson-dev libasound2-dev libgl1-mesa-dev build-essential \
@@ -25,15 +24,19 @@ jobs:
           bison flex gawk rsync python-is-python3 libncurses5-dev patchutils \
           xfonts-utils libparse-yapp-perl libxml-parser-perl
 
+      - name: Fix Link Rot (Apache Ant)
+        run: |
+          # Podmieniamy martwy link do Apache Ant na działający mirror
+          # Plik w v4.8 znajduje się w packages/tools/apache-ant/package.mk
+          sed -i 's|downloads.apache.org/ant/binaries|ftp.ubuntu-tw.org/apache-dist/ant/binaries|g' packages/tools/apache-ant/package.mk
+
       - name: Fix Script Permissions
         run: |
-          # Nadajemy uprawnienia wykonywania skryptom
           chmod +x ./scripts/*
           chmod +x ./pylib/* || true
 
       - name: Build EmuELEC Image
         run: |
-          # Komenda budująca pełny obraz systemu
           PROJECT=Amlogic-ce DEVICE=Amlogic-ng ARCH=aarch64 DISTRO=EmuELEC make image
 
       - name: Upload Resulting Image
