@@ -18,6 +18,9 @@ post_unpack() {
   sed -i 's/-DCONFIG_CONCURRENT_MODE//g; s/^CONFIG_POWER_SAVING.*$/CONFIG_POWER_SAVING = n/g; s/^CONFIG_RTW_DEBUG.*/CONFIG_RTW_DEBUG = n/g' $PKG_BUILD/*/Makefile
   sed -i 's/^#define CONFIG_DEBUG.*//g' $PKG_BUILD/*/include/autoconf.h
   sed -i 's/#define DEFAULT_RANDOM_MACADDR.*1/#define DEFAULT_RANDOM_MACADDR 0/g' $PKG_BUILD/*/core/rtw_ieee80211.c
+
+# TWOJA DOPISKA: Dodajemy ID chipa S9082C (02e7:9082) do tabeli sdio_ids
+  sed -i '/{ SDIO_DEVICE(0x024c, 0x8179)/a \	{ SDIO_DEVICE(0x02e7, 0x9082), .driver_data = RTL8188E }, /* S9082C */' $PKG_BUILD/*/os_dep/linux/sdio_intf.c
 }
 
 pre_make_target() {

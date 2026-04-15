@@ -7,7 +7,7 @@ PKG_VERSION="1.13"
 PKG_SHA256="58f08b4db3dc31ed152c04896ee9172d22052bc7ef12888028c01d8b1d60ade0"
 PKG_LICENSE="LGPL"
 PKG_SITE="https://taglib.org"
-PKG_URL="https://taglib.org/releases/${PKG_NAME}-${PKG_VERSION}.tar.gz"
+PKG_URL="https://github.com/taglib/taglib/releases/download/v1.13/taglib-1.13.tar.gz"
 PKG_DEPENDS_TARGET="toolchain cmake:host zlib"
 PKG_LONGDESC="TagLib is a library for reading and editing the meta-data of several popular audio formats."
 

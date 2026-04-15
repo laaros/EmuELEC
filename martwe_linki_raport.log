@@ -1,0 +1,197 @@
+[TIMEOUT/PADŁ] lib32-libpulse | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libvorbisidec | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-alsa-lib | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-openal-soft | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-mpg123-compat | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-opusfile | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libmodplug | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-opus | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libvorbis | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-flac | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libogg | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libsndfile | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-gcc | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-SDL2_image | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-opengl-meson | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-gl4es | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libpng | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libdrm | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-cairo | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-harfbuzz | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-mali-bifrost | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-librga | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-freetype | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-fontconfig | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libpciaccess | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-pixman | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-util-macros | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libgo2 | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-util-linux | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-systemd-libs | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libevdev | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libusb | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-dbus | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-openssl | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-nettle | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-gnutls | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-toolchain | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-uae4arm | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-pcsx_rearmed | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-parallel-n64 | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-mupen64plus | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-retroarch | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-flycast | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-retrorun | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-bennugd-monolithic | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-droidports | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-box86 | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-zlib | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libzip | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-zstd | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-bzip2 | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-ffmpeg | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-SDL2 | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libass | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libcap | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-glibc | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-pcre | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libtool | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libffi | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-gmp | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-binutils | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-fribidi | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-glib | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-linux-headers | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-pcre2 | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-ldconfig | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-nold | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libidn2 | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-tre | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-libxml2 | PKG_URL=""
+[TIMEOUT/PADŁ] lib32-expat | PKG_URL=""
+[BŁĄD 404] game.libretro.vice | https://github.com/kodi-game/game.libretro.vice/archive/3.5.0.37-Nexus.tar.gz
+[TIMEOUT/PADŁ] kodi-theme-Estuary | PKG_URL=""
+[TIMEOUT/PADŁ] gcc-bpf | PKG_URL=""
+[TIMEOUT/PADŁ] gcc-aarch64 | PKG_URL=""
+[TIMEOUT/PADŁ] gcc-arm-none-eabi | PKG_URL=""
+[TIMEOUT/PADŁ] gcc-or1k | PKG_URL=""
+[TIMEOUT/PADŁ] Amlogic | PKG_URL=""
+[TIMEOUT/PADŁ] emuelec | PKG_URL=""
+[TIMEOUT/PADŁ] emuelec-ports | PKG_URL=""
+[TIMEOUT/PADŁ] tmntsr | PKG_URL=""
+[TIMEOUT/PADŁ] celeste | PKG_URL=""
+[TIMEOUT/PADŁ] shovelknight | PKG_URL=""
+[TIMEOUT/PADŁ] Amlogic-no | PKG_URL=""
+[BŁĄD 404] duckstation-lr | https://www.duckstation.org/libretro/duckstation_libretro_linux_aarch64.zip
+[TIMEOUT/PADŁ] emuelec-32bit-info | PKG_URL=""
+[TIMEOUT/PADŁ] evdev_tools | PKG_URL=""
+[BŁĄD 404] light | https://github.com/haikarainen/light.git
+[TIMEOUT/PADŁ] munt_alsadrv | PKG_URL=""
+[TIMEOUT/PADŁ] emuelec-tools | PKG_URL=""
+[TIMEOUT/PADŁ] vksdl | PKG_URL=""
+[BŁĄD 403] modplug | https://gitlab.com/solarus-games/libmodplug.git
+[BŁĄD 404] eigen | http://bitbucket.org/eigen/eigen/get/3.2.10.tar.bz2
+[TIMEOUT/PADŁ] Amlogic-ng | PKG_URL=""
+[TIMEOUT/PADŁ] sdlgamepadmap | PKG_URL=""
+[BŁĄD 404] xa | https://www.floodgap.com/retrotech/xa/dists/xa-2.3.10.tar.gz
+[TIMEOUT/PADŁ] viceSA | https://freefr.dl.sourceforge.net/project/vice-emu/releases/vice-3.3.tar.gz
+[TIMEOUT/PADŁ] mupen64plussa | PKG_URL=""
+[TIMEOUT/PADŁ] wait-time-sync | PKG_URL=""
+[TIMEOUT/PADŁ] entropy | PKG_URL=""
+[TIMEOUT/PADŁ] corefonts | PKG_URL=""
+[TIMEOUT/PADŁ] alsa | PKG_URL=""
+[TIMEOUT/PADŁ] mediacenter | PKG_URL=""
+[TIMEOUT/PADŁ] x11 | PKG_URL=""
+[TIMEOUT/PADŁ] initramfs | PKG_URL=""
+[TIMEOUT/PADŁ] virtual | PKG_URL=""
+[TIMEOUT/PADŁ] misc-packages | PKG_URL=""
+[TIMEOUT/PADŁ] libc | PKG_URL=""
+[TIMEOUT/PADŁ] wl | PKG_URL=""
+[TIMEOUT/PADŁ] linux-firmware | PKG_URL=""
+[TIMEOUT/PADŁ] network | PKG_URL=""
+[TIMEOUT/PADŁ] autotools | PKG_URL=""
+[TIMEOUT/PADŁ] remote | PKG_URL=""
+[TIMEOUT/PADŁ] linux-drivers | PKG_URL=""
+[TIMEOUT/PADŁ] toolchain | PKG_URL=""
+[TIMEOUT/PADŁ] debug | PKG_URL=""
+[BŁĄD 404] libmpeg2 | http://libmpeg2.sourceforge.net/files/libmpeg2-0.5.1.tar.gz
+[BŁĄD 405] rtmpdump | http://repo.or.cz/rtmpdump.git/snapshot/c5f04a58fc2aeea6296ca7c44ee4734c18401aa3.tar.gz
+[BŁĄD 405] edid-decode | https://repo.or.cz/edid-decode.git/snapshot/9ba4e90f3c0705351d32f526653e3e765fa2cf64.tar.gz
+[BŁĄD 403] weston | https://gitlab.freedesktop.org/wayland/weston/uploads/f5648c818fba5432edc3ea63c4db4813/weston-11.0.1.tar.xz
+[BŁĄD 403] wayland | https://gitlab.freedesktop.org/wayland/wayland/-/releases/1.21.0/downloads/wayland-1.21.0.tar.xz
+[BŁĄD 403] wayland-protocols | https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/1.31/downloads/wayland-protocols-1.31.tar.xz
+[TIMEOUT/PADŁ] testing | PKG_URL=""
+[BŁĄD 404] media_tree | http://linuxtv.org/downloads/drivers/linux-media-2021-04-08-4f4e6644cd87.tar.bz2
+[TIMEOUT/PADŁ] binutils-bpf | PKG_URL=""
+[BŁĄD 404] fakeroot | http://ftp.debian.org/debian/pool/main/f/fakeroot/fakeroot_1.30.1.orig.tar.gz
+[TIMEOUT/PADŁ] gnulib | http://git.savannah.gnu.org/cgit/gnulib.git/snapshot/gnulib-ebaa53c5f1253974c6f23bb1500d8de198e84ab8.tar.gz
+[TIMEOUT/PADŁ] xxd | PKG_URL=""
+[TIMEOUT/PADŁ] binutils-or1k | PKG_URL=""
+[TIMEOUT/PADŁ] binutils-aarch64 | PKG_URL=""
+[TIMEOUT/PADŁ] binutils-arm-none-eabi | PKG_URL=""
+[TIMEOUT/PADŁ] configtools | http://git.savannah.gnu.org/cgit/config.git/snapshot/config-20403c5701973a4cbd7e0b4bbeb627fcd424a0f1.tar.gz
+[TIMEOUT/PADŁ] installer | PKG_URL=""
+[TIMEOUT/PADŁ] megatools | https://megatools.megous.com/builds/megatools-1.10.3.tar.gz
+[TIMEOUT/PADŁ] u-boot-tools | PKG_URL=""
+[TIMEOUT/PADŁ] grub | http://git.savannah.gnu.org/cgit/grub.git/snapshot/grub-635ef55ed1252f92fe3bf70caefd185dcc507c43.tar.gz
+[BŁĄD 404] libretro-scummvm | https://github.com/libretro/scummvm-wrapper/archive/0b219a46770776e10c954c6242870928113cacc0.tar.gz
+[TIMEOUT/PADŁ] oem | PKG_URL=""
+[TIMEOUT/PADŁ] webgrabplus | PKG_URL=""
+[TIMEOUT/PADŁ] tvheadend | PKG_URL=""
+[TIMEOUT/PADŁ] tvmosaic | PKG_URL=""
+[TIMEOUT/PADŁ] bluetooth-audio | PKG_URL=""
+[TIMEOUT/PADŁ] vdr-addon | PKG_URL=""
+[TIMEOUT/PADŁ] dispmanx_vnc | PKG_URL=""
+[TIMEOUT/PADŁ] touchscreen | PKG_URL=""
+[BŁĄD 405] oscam | https://repo.or.cz/oscam.git/snapshot/db7c4cbdbd34a9b0464070b1a46e146e6029a2cb.tar.gz
+[TIMEOUT/PADŁ] pcscd | PKG_URL=""
+[TIMEOUT/PADŁ] hyperion | PKG_URL=""
+[TIMEOUT/PADŁ] emby | PKG_URL=""
+[TIMEOUT/PADŁ] adafruit-libraries | PKG_URL=""
+[TIMEOUT/PADŁ] hdhomerun | PKG_URL=""
+[TIMEOUT/PADŁ] imon-mce | PKG_URL=""
+[TIMEOUT/PADŁ] sapphire | PKG_URL=""
+[TIMEOUT/PADŁ] steamcontroller | PKG_URL=""
+[TIMEOUT/PADŁ] sundtek-mediatv | PKG_URL=""
+[TIMEOUT/PADŁ] moonlight | PKG_URL=""
+[TIMEOUT/PADŁ] estouchy | PKG_URL=""
+[TIMEOUT/PADŁ] repository.linuxserver.docker | PKG_URL=""
+[TIMEOUT/PADŁ] chromium | PKG_URL=""
+[BŁĄD 404] tune-s2 | https://bitbucket.org/CrazyCat/tune-s2/get/60cc4aaa70b646d38f2e40251860375283c44816.tar.gz
+[BŁĄD 405] dvblast | http://repo.or.cz/dvblast.git/snapshot/4270dcae7b754b25ad27332bb1c55b6b23b85b0d.tar.gz
+[BŁĄD 404] dvb-apps | https://linuxtv.org/hg/dvb-apps/archive/3d43b280298c.tar.bz2
+[FAŁSZYWE 200] w_scan | https://www.gen2vdr.de/wirbel/w_scan/w_scan-20170107.tar.bz2
+[BŁĄD 404] szap-s2 | https://bitbucket.org/CrazyCat/szap-s2/get/69ff3584caf9b46f7a551b39b9f9956f8461377c.tar.gz
+[TIMEOUT/PADŁ] tntnet | http://www.tntnet.org/download/tntnet-3.0.tar.gz
+[BŁĄD 404] libhdhomerun | https://download.silicondust.com/hdhomerun/libhdhomerun_20210624.tgz
+[TIMEOUT/PADŁ] chrome-libXfixes | PKG_URL=""
+[TIMEOUT/PADŁ] chrome-libxshmfence | PKG_URL=""
+[TIMEOUT/PADŁ] chrome-libXcomposite | PKG_URL=""
+[TIMEOUT/PADŁ] chrome-libxcb | PKG_URL=""
+[TIMEOUT/PADŁ] chrome-libXdamage | PKG_URL=""
+[TIMEOUT/PADŁ] chrome-libXtst | PKG_URL=""
+[TIMEOUT/PADŁ] chrome-libxkbcommon | PKG_URL=""
+[TIMEOUT/PADŁ] chrome-libXrender | PKG_URL=""
+[BŁĄD 404] unclutter | https://sourceforge.net/projects/unclutter/unclutter/source_1.09/unclutter-1.09.tar.gz
+[TIMEOUT/PADŁ] chrome-libXi | PKG_URL=""
+[TIMEOUT/PADŁ] harfbuzz-icu | PKG_URL=""
+[TIMEOUT/PADŁ] jre-libbluray | PKG_URL=""
+[TIMEOUT/PADŁ] jre-libXinerama | PKG_URL=""
+[BŁĄD 404] apache-ant | https://downloads.apache.org/ant/binaries/apache-ant-1.10.15-bin.tar.xz
+[TIMEOUT/PADŁ] cxxtools | http://www.tntnet.org/download/cxxtools-3.0.tar.gz
+[TIMEOUT/PADŁ] libid3tag | ftp://ftp.mars.org/pub/mpeg/libid3tag-0.15.1b.tar.gz
+[BŁĄD 405] evtest | https://repo.or.cz/evtest.git/snapshot/evtest-1.35.tar.gz
+[TIMEOUT/PADŁ] ncftp | ftp://ftp.ncftp.com/ncftp/ncftp-3.2.6-src.tar.xz
+[TIMEOUT/PADŁ] lan951x-led-ctl | https://mockmoon-cybernetics.ch/cgi/cgit/lan951x-led-ctl.git/snapshot/lan951x-led-ctl-1.0.tar.xz
+[TIMEOUT/PADŁ] alsa-plugins | ftp://ftp.alsa-project.org/pub/plugins/alsa-plugins-1.2.7.1.tar.bz2
+[TIMEOUT/PADŁ] mesa-demos | ftp://ftp.freedesktop.org/pub/mesa/demos/mesa-demos-8.4.0.tar.bz2
+[BŁĄD 404] opencaster | http://ftp.de.debian.org/debian/pool/main/o/opencaster/opencaster_3.2.2+dfsg.orig.tar.gz
+[TIMEOUT/PADŁ] network-tools | PKG_URL=""
+[TIMEOUT/PADŁ] mono | PKG_URL=""
+[TIMEOUT/PADŁ] multimedia-tools | PKG_URL=""
+[TIMEOUT/PADŁ] system-tools | PKG_URL=""
+[TIMEOUT/PADŁ] ffmpeg-tools | PKG_URL=""
+[TIMEOUT/PADŁ] game-tools | PKG_URL=""
+[TIMEOUT/PADŁ] dvb-tools | PKG_URL=""
+[TIMEOUT/PADŁ] rpi-tools | PKG_URL=""
+[TIMEOUT/PADŁ] xmlstarlet | http://netcologne.dl.sourceforge.net/project/xmlstar/xmlstarlet/1.6.1/xmlstarlet-1.6.1.tar.gz

@@ -15,7 +15,12 @@ PKG_LONGDESC="ScummVM is a program which allows you to run certain classic graph
 pre_configure_target() {
   cd ${PKG_BUILD}
 
-  TARGET_CONFIGURE_OPTS="--disable-opengl-game \
+  # Dodajemy --disable-all-engines, żeby mieć czysty start, 
+  # a potem JAWNIE włączamy to, co było + lastexpress.
+  # Dodajemy też --enable-release dla stabilności binarki.
+  
+  TARGET_CONFIGURE_OPTS="--disable-all-engines \
+                         --disable-opengl-game \
                          --disable-opengl-game-classic \
                          --disable-opengl-game-shaders \
                          --host=${TARGET_NAME} \
@@ -26,21 +31,19 @@ pre_configure_target() {
                          --with-sdl-prefix=${SYSROOT_PREFIX}/usr \
                          --disable-debug \
                          --enable-release \
-                         --enable-engine=xeen \
-                         --enable-engine=mm \
-                         --enable-engine=adl,testbed,scumm,scumm_7_8,grim,monkey4,mohawk,myst,riven,sci32,agos2,sword2,drascula,sky,lure,queen,testbed,director,stark \
+                         --enable-engine=xeen,mm,adl,testbed,scumm,scumm_7_8,grim,monkey4,mohawk,myst,riven,sci32,agos2,sword2,drascula,sky,lure,queen,director,stark,lastexpress \
                          --prefix=/usr/local"
 }
 
 configure_target() {
   cd ${PKG_BUILD}
-  
   ./configure ${TARGET_CONFIGURE_OPTS}
 }
 
 make_target() {
   cd ${PKG_BUILD}
-  
+  # Jeśli linker znów spanikuje przy linkowaniu scummvm (brak RAM), 
+  # będziemy musieli zdjąć PARALLEL_JOBS tylko dla tego kroku.
   make ${PKG_MAKE_OPTS_TARGET} V=1
 }
 

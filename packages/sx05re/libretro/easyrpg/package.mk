@@ -37,16 +37,27 @@ PKG_BUILD_FLAGS="+pic"
 PKG_IS_ADDON="no"
 PKG_AUTORECONF="no"
 
+# FIX 1: Dodajemy flagę wyłączającą budowanie pliku wykonywalnego (i dokumentacji man)
 PKG_CMAKE_OPTS_TARGET="-DPLAYER_TARGET_PLATFORM=libretro \
+                       -DPLAYER_BUILD_EXECUTABLE=OFF \
                        -DBUILD_SHARED_LIBS=ON \
                        -DCMAKE_BUILD_TYPE=Release"
 
 pre_make_target() {
+  # KLUCZ: Ninja już wygenerował instrukcje, więc zmieniamy komendę a2x na /bin/true 
+  # bezpośrednio w pliku wykonawczym Ninja.
+  if [ -f "${PKG_BUILD}/.${TARGET_NAME}/build.ninja" ]; then
+    echo "Hacking build.ninja to bypass a2x..."
+    sed -i 's|/usr/bin/a2x|/bin/true|g' "${PKG_BUILD}/.${TARGET_NAME}/build.ninja"
+  fi
+
+  # Twoje standardowe poprawki flag
   find ${PKG_BUILD} -name flags.make -exec sed -i "s:isystem :I:g" \{} \;
   find ${PKG_BUILD} -name build.ninja -exec sed -i "s:isystem :I:g" \{} \;
 }
 
 makeinstall_target() {
   mkdir -p ${INSTALL}/usr/lib/libretro
+  # Przywracamy Twoją oryginalną ścieżkę kopiowania
   cp ${PKG_BUILD}/.${TARGET_NAME}/easyrpg_libretro.so ${INSTALL}/usr/lib/libretro/
 }

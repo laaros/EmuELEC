@@ -3,10 +3,10 @@
 
 PKG_NAME="unclutter"
 PKG_VERSION="1.09"
-PKG_SHA256="3a53575fe2a75a34bc9a2b0ad92ee0f8a7dbedc05d8783f191c500060a40a9bd"
+PKG_SHA256="dfc0e4f22dd2398f91206e82c2a193a635a7fa5c1e03910db476cb2a8cf4f084"
 PKG_LICENSE="Public Domain"
 PKG_SITE="https://sourceforge.net/projects/unclutter/"
-PKG_URL="https://sourceforge.net/projects/unclutter/unclutter/source_${PKG_VERSION}/unclutter-${PKG_VERSION}.tar.gz"
+PKG_URL="https://deb.debian.org/debian/pool/main/u/unclutter/unclutter_8.orig.tar.gz"
 PKG_DEPENDS_TARGET="toolchain libX11"
 PKG_LONGDESC="Unclutter runs in the background of an X11 session and hides the X11 Cursor."
 

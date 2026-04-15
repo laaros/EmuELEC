@@ -1,0 +1,297 @@
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: sqlite | URL: https://www.sqlite.org/2022/sqlite-autoconf-${PKG_VERSION_SQLITE/./0}.tar.gz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: game.libretro.vice
+Plik: packages/mediacenter/kodi-binary-addons/game.libretro.vice/package.mk
+Sprawdzany URL: https://github.com/kodi-game/game.libretro.vice/archive/3.5.0.37-Nexus.tar.gz
+Zwrócony format: text/plain; charset=utf-8
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: soxr | URL: ${SOURCEFORGE_SRC}/soxr/soxr-0.1.3-Source.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: lame | URL: ${SOURCEFORGE_SRC}/lame/lame/3.100/lame-3.100.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: libmodplug | URL: ${SOURCEFORGE_SRC}/modplug-xmms/libmodplug/0.8.9.0/libmodplug-0.8.9.0.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: Python3 | URL: https://www.python.org/ftp/python/3.11.2/${PKG_NAME::-1}-3.11.2.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: giflib | URL: ${SOURCEFORGE_SRC}/giflib/giflib-5.2.1.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: gdk-pixbuf | URL: https://ftp.gnome.org/pub/gnome/sources/gdk-pixbuf/${PKG_VERSION:0:4}/gdk-pixbuf-2.42.10.tar.xz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: mesa
+Plik: packages/graphics/mesa/package.mk
+Sprawdzany URL: https://mesa.freedesktop.org/archive/mesa-.tar.xz
+Zwrócony format: text/html; charset=iso-8859-1
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: libpng | URL: ${SOURCEFORGE_SRC}/libpng/libpng-1.6.40.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: ftgl | URL: ${DISTRO_SRC}/ftgl-2.1.2.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: glew | URL: ${SOURCEFORGE_SRC}/glew/glew/2.2.0/glew-2.2.0.tgz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: pango | URL: https://download.gnome.org/sources/pango/${PKG_VERSION:0:4}/pango-1.50.12.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: cairo | URL: https://download.gnome.org/sources/cairo/$(get_pkg_version_maj_min)/cairo-1.17.6.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: bcm2835-driver | URL: ${DISTRO_SRC}/bcm2835-driver-fdb9eafae4b83e553593937eae8e77b0193903c3.tar.xz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: duckstation-lr
+Plik: packages/sx05re/libretro/duckstation-lr/package.mk
+Sprawdzany URL: https://www.duckstation.org/libretro/duckstation_libretro_linux_aarch64.zip
+Zwrócony format: text/html; charset=utf-8
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: freeimage | URL: ${SOURCEFORGE_SRC}/freeimage/FreeImage3180.zip
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: poppler | URL: https://gitlab.freedesktop.org/poppler/poppler/-/archive/${_PKG_TAG}/poppler-${_PKG_TAG}.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: grep | URL: https://ftp.gnu.org/gnu/${PKG_NAME}/grep-3.11.tar.gz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: light
+Plik: packages/sx05re/tools/sysutils/light/package.mk
+Sprawdzany URL: https://github.com/haikarainen/light.git
+Zwrócony format: text/html; charset=utf-8
+---------------------------------------------------
+[BŁĄD 403] Pakiet: modplug
+Plik: packages/sx05re/tools/sound/modplug/package.mk
+Sprawdzany URL: https://gitlab.com/solarus-games/libmodplug.git
+Zwrócony format: text/html; charset=UTF-8
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: timidity | URL: ${SOURCEFORGE_SRC}/timidity/TiMidity++-2.15.0.tar.xz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: eigen
+Plik: packages/sx05re/tools/unused/eigen/package.mk
+Sprawdzany URL: http://bitbucket.org/eigen/eigen/get/3.2.10.tar.bz2
+Zwrócony format: text/plain; charset=utf-8
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: reicastsa
+Plik: packages/sx05re/tools/unused/emulators/reicastsa/package.mk
+Sprawdzany URL: https://github.com/reicast/reicast-emulator/archive/7e11e7aff6d704de4ad8ad7531f597df058099ac
+cb278e367b5e5635be9ebf45fd77fac2ce2fed7a.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: qt-everywhere | URL: http://download.qt.io/archive/qt/${PKG_VERSION::-2}/5.15.0/single/qt-everywhere-src-5.15.0.tar.xz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: xa
+Plik: packages/sx05re/emulators/viceSA/xa/package.mk
+Sprawdzany URL: https://www.floodgap.com/retrotech/xa/dists/xa-2.3.10.tar.gz
+Zwrócony format: text/html
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: viceSA
+Plik: packages/sx05re/emulators/viceSA/package.mk
+Sprawdzany URL: https://freefr.dl.sourceforge.net/project/vice-emu/releases/vice-3.3.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: dosbox-x
+Plik: packages/sx05re/emulators/dosbox-x/package.mk
+Sprawdzany URL: https://github.com/joncampbell123/dosbox-x/archive/286e859e08b60a04c0b4c2bc952432122c957a9c
+5e7f129f43683a0dd5a797d29b962a429d9bd0a7.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: terminus-font | URL: https://downloads.sourceforge.net/project/terminus-font/terminus-font-${PKG_VERSION:0:4}/terminus-font-4.49.1.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: util-linux | URL: https://www.kernel.org/pub/linux/utils/util-linux/v$(get_pkg_version_maj_min)/util-linux-2.38.1.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: cryptsetup | URL: https://www.kernel.org/pub/linux/utils/cryptsetup/v$PKG_MAJOR/cryptsetup-$PKG_MAJOR.4.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: gnutls | URL: https://www.gnupg.org/ftp/gcrypt/gnutls/v${PKG_VERSION:0:3}/gnutls-3.7.8.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: nss | URL: https://ftp.mozilla.org/pub/security/nss/releases/NSS_${PKG_VERSION//./_}_RTM/src/nss-3.87-with-nspr-$(get_pkg_version nspr).tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: brcmfmac_sdio-firmware-imx | URL: ${DISTRO_SRC}/brcmfmac_sdio-firmware-imx-0.1.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: 7-zip | URL: https://www.7-zip.org/a/7z${PKG_VERSION/./}-src.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: zip | URL: ${SOURCEFORGE_SRC}/infozip/Zip%203.x%20%28latest%29/3.0/zip${PKG_VERSION/./}.tar.gz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: libmpeg2
+Plik: packages/multimedia/libmpeg2/package.mk
+Sprawdzany URL: http://libmpeg2.sourceforge.net/files/libmpeg2-0.5.1.tar.gz
+Zwrócony format: text/html
+---------------------------------------------------
+[BŁĄD 405] Pakiet: rtmpdump
+Plik: packages/multimedia/rtmpdump/package.mk
+Sprawdzany URL: http://repo.or.cz/rtmpdump.git/snapshot/c5f04a58fc2aeea6296ca7c44ee4734c18401aa3.tar.gz
+Zwrócony format: text/plain; charset=utf-8; format=fixed
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: libssh | URL: https://www.libssh.org/files/$(get_pkg_version_maj_min)/libssh-0.10.4.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: libnl | URL: https://github.com/thom311/libnl/releases/download/libnl${PKG_VERSION//./_}/libnl-3.7.0.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: rpcbind | URL: ${SOURCEFORGE_SRC}/rpcbind/rpcbind/1.2.6/rpcbind-1.2.6.tar.bz2
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: nfs-utils | URL: ${SOURCEFORGE_SRC}/nfs/nfs-utils/2.6.4/nfs-utils-2.6.4.tar.bz2
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: bcm_sta | URL: ${DISTRO_SRC}/bcm_sta-6.30.223.271.tar.xz
+---------------------------------------------------
+[BŁĄD 405] Pakiet: edid-decode
+Plik: packages/debug/edid-decode/package.mk
+Sprawdzany URL: https://repo.or.cz/edid-decode.git/snapshot/9ba4e90f3c0705351d32f526653e3e765fa2cf64.tar.gz
+Zwrócony format: text/plain; charset=utf-8; format=fixed
+---------------------------------------------------
+[BŁĄD 403] Pakiet: weston
+Plik: packages/wayland/weston/package.mk
+Sprawdzany URL: https://gitlab.freedesktop.org/wayland/weston/uploads/f5648c818fba5432edc3ea63c4db4813/weston-11.0.1.tar.xz
+Zwrócony format: application/xml
+---------------------------------------------------
+[BŁĄD 403] Pakiet: wayland
+Plik: packages/wayland/wayland/package.mk
+Sprawdzany URL: https://gitlab.freedesktop.org/wayland/wayland/-/releases/1.21.0/downloads/wayland-1.21.0.tar.xz
+Zwrócony format: application/xml
+---------------------------------------------------
+[BŁĄD 403] Pakiet: wayland-protocols
+Plik: packages/wayland/wayland-protocols/package.mk
+Sprawdzany URL: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/1.31/downloads/wayland-protocols-1.31.tar.xz
+Zwrócony format: application/xml
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: simplejson | URL: https://files.pythonhosted.org/packages/source/${PKG_NAME:0:1}/simplejson/simplejson-3.18.1.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: MarkupSafe | URL: https://files.pythonhosted.org/packages/source/${PKG_NAME:0:1}/MarkupSafe/MarkupSafe-2.1.1.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: Jinja2 | URL: https://files.pythonhosted.org/packages/source/${PKG_NAME:0:1}/Jinja2/Jinja2-3.1.2.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: distutilscross | URL: https://files.pythonhosted.org/packages/source/${PKG_NAME:0:1}/distutilscross/distutilscross-0.1.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: pygobject | URL: http://ftp.gnome.org/pub/GNOME/sources/pygobject/$(get_pkg_version_maj_min)/pygobject-3.42.2.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: Mako | URL: https://files.pythonhosted.org/packages/source/${PKG_NAME:0:1}/Mako/Mako-1.2.4.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: media_tree_cc | URL: ${DISTRO_SRC}/media_tree_cc-2021-02-16.tar.bz2
+---------------------------------------------------
+[BŁĄD 404] Pakiet: media_tree
+Plik: packages/linux-driver-addons/dvb/depends/media_tree/package.mk
+Sprawdzany URL: http://linuxtv.org/downloads/drivers/linux-media-2021-04-08-4f4e6644cd87.tar.bz2
+Zwrócony format: text/html; charset=iso-8859-1
+---------------------------------------------------
+[BŁĄD 404] Pakiet: fakeroot
+Plik: packages/devel/fakeroot/package.mk
+Sprawdzany URL: http://ftp.debian.org/debian/pool/main/f/fakeroot/fakeroot_1.30.1.orig.tar.gz
+Zwrócony format: text/html; charset=iso-8859-1
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: yajl | URL: ${DISTRO_SRC}/yajl-2.1.0.tar.xz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: gnulib
+Plik: packages/devel/gnulib/package.mk
+Sprawdzany URL: http://git.savannah.gnu.org/cgit/gnulib.git/snapshot/gnulib-ebaa53c5f1253974c6f23bb1500d8de198e84ab8.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: glib | URL: https://download.gnome.org/sources/glib/$(get_pkg_version_maj_min)/glib-2.75.2.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: boost | URL: https://archives.boost.io/release/1.83.0/source/boost_${PKG_VERSION//./_}.tar.bz2
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: json-c | URL: https://github.com/json-c/json-c/archive/json-c-${PKG_VERSION%-*}.tar.gz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: configtools
+Plik: packages/devel/configtools/package.mk
+Sprawdzany URL: http://git.savannah.gnu.org/cgit/config.git/snapshot/config-20403c5701973a4cbd7e0b4bbeb627fcd424a0f1.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: pcre | URL: ${SOURCEFORGE_SRC}/pcre/pcre/8.45/pcre-8.45.tar.bz2
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: cmake | URL: https://cmake.org/files/v$(get_pkg_version_maj_min)/cmake-3.28.1.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: libfstrcmp | URL: https://downloads.sourceforge.net/project/fstrcmp/fstrcmp/$(get_pkg_version_maj_min)/fstrcmp-0.7.D001.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: swig | URL: ${SOURCEFORGE_SRC}/swig/swig-4.1.1.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: rustc-snapshot | URL: https://static.rust-lang.org/dist/rustc-$(get_pkg_version rust)-${MACHINE_HARDWARE_NAME}-unknown-linux-gnu.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: cargo-snapshot | URL: https://static.rust-lang.org/dist/cargo-$(get_pkg_version rust)-${MACHINE_HARDWARE_NAME}-unknown-linux-gnu.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: rust-std-snapshot | URL: https://static.rust-lang.org/dist/rust-std-$(get_pkg_version rust)-${MACHINE_HARDWARE_NAME}-unknown-linux-gnu.tar.xz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: megatools
+Plik: packages/tools/megatools/package.mk
+Sprawdzany URL: https://megatools.megous.com/builds/megatools-1.10.3.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: plymouth-lite | URL: ${DISTRO_SRC}/plymouth-lite-0.6.0.tar.bz2
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: nano | URL: https://www.nano-editor.org/dist/v${PKG_VERSION%%.*}/nano-7.1.tar.xz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: rkbin
+Plik: packages/tools/rkbin/package.mk
+Sprawdzany URL: https://github.com/rockchip-linux/rkbin/archive/5e54e6c0bbc0141985aca17adcebf3692cdc7f78
+b0c100f1a260d807df450019774993c761beb79d.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: bcm2835-bootloader | URL: ${DISTRO_SRC}/bcm2835-bootloader-fdb9eafae4b83e553593937eae8e77b0193903c3.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: hdparm | URL: ${SOURCEFORGE_SRC}/hdparm/hdparm/hdparm-9.65.tar.gz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: grub
+Plik: packages/tools/grub/package.mk
+Sprawdzany URL: http://git.savannah.gnu.org/cgit/grub.git/snapshot/grub-635ef55ed1252f92fe3bf70caefd185dcc507c43.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+---------------------------------------------------
+[BŁĄD 404] Pakiet: libretro-scummvm
+Plik: packages/emulation/libretro-scummvm/package.mk
+Sprawdzany URL: https://github.com/libretro/scummvm-wrapper/archive/0b219a46770776e10c954c6242870928113cacc0.tar.gz
+Zwrócony format: text/plain; charset=utf-8
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: mpd | URL: http://www.musicpd.org/download/mpd/$(get_pkg_version_maj_min)/mpd-0.23.12.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: boblightd | URL: ${DISTRO_SRC}/boblightd-478.tar.xz
+---------------------------------------------------
+[FAŁSZYWE 200 - TO STRONA HTML!] Pakiet: oscam
+Plik: packages/addons/service/oscam/package.mk
+Sprawdzany URL: https://repo.or.cz/oscam.git/snapshot/db7c4cbdbd34a9b0464070b1a46e146e6029a2cb.tar.gz
+Zwrócony format: text/html; charset=utf-8
+---------------------------------------------------
+[BŁĄD 404] Pakiet: tune-s2
+Plik: packages/addons/addon-depends/dvb-tools-depends/tune-s2/package.mk
+Sprawdzany URL: https://bitbucket.org/CrazyCat/tune-s2/get/60cc4aaa70b646d38f2e40251860375283c44816.tar.gz
+Zwrócony format: text/plain; charset=utf-8
+---------------------------------------------------
+[FAŁSZYWE 200 - TO STRONA HTML!] Pakiet: dvblast
+Plik: packages/addons/addon-depends/dvb-tools-depends/dvblast/package.mk
+Sprawdzany URL: http://repo.or.cz/dvblast.git/snapshot/4270dcae7b754b25ad27332bb1c55b6b23b85b0d.tar.gz
+Zwrócony format: text/html; charset=utf-8
+---------------------------------------------------
+[BŁĄD 404] Pakiet: dvb-apps
+Plik: packages/addons/addon-depends/dvb-tools-depends/dvb-apps/package.mk
+Sprawdzany URL: https://linuxtv.org/hg/dvb-apps/archive/3d43b280298c.tar.bz2
+Zwrócony format: text/html; charset=iso-8859-1
+---------------------------------------------------
+[FAŁSZYWE 200 - TO STRONA HTML!] Pakiet: w_scan
+Plik: packages/addons/addon-depends/dvb-tools-depends/w_scan/package.mk
+Sprawdzany URL: https://www.gen2vdr.de/wirbel/w_scan/w_scan-20170107.tar.bz2
+Zwrócony format: text/html; charset=utf-8
+---------------------------------------------------
+[BŁĄD 404] Pakiet: szap-s2
+Plik: packages/addons/addon-depends/dvb-tools-depends/szap-s2/package.mk
+Sprawdzany URL: https://bitbucket.org/CrazyCat/szap-s2/get/69ff3584caf9b46f7a551b39b9f9956f8461377c.tar.gz
+Zwrócony format: text/plain; charset=utf-8
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: icu | URL: https://github.com/unicode-org/icu/archive/release-${PKG_VERSION//./-}.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: argtable2 | URL: https://downloads.sourceforge.net/project/argtable/argtable/argtable-2.13/argtable2-${PKG_VERSION:2:4}.tar.gz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: tntnet
+Plik: packages/addons/addon-depends/tntnet/package.mk
+Sprawdzany URL: http://www.tntnet.org/download/tntnet-3.0.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: libmad | URL: ${SOURCEFORGE_SRC}/mad/libmad-0.15.1b.tar.gz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: libhdhomerun
+Plik: packages/addons/addon-depends/libhdhomerun/package.mk
+Sprawdzany URL: https://download.silicondust.com/hdhomerun/libhdhomerun_20210624.tgz
+Zwrócony format: text/plain; charset=utf-8
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: at-spi2-core | URL: https://download.gnome.org/sources/at-spi2-core/${PKG_VERSION:0:4}/at-spi2-core-2.47.1.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: gtk3 | URL: https://ftp.gnome.org/pub/gnome/sources/gtk+/${PKG_VERSION:0:4}/gtk+-3.24.36.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: at-spi2-atk | URL: https://ftp.gnome.org/pub/gnome/sources/at-spi2-atk/${PKG_VERSION:0:4}/at-spi2-atk-2.38.0.tar.xz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: atk | URL: https://ftp.gnome.org/pub/gnome/sources/atk/${PKG_VERSION:0:4}/atk-2.38.0.tar.xz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: unclutter
+Plik: packages/addons/addon-depends/chrome-depends/unclutter/package.mk
+Sprawdzany URL: https://sourceforge.net/projects/unclutter/unclutter/source_1.09/unclutter-1.09.tar.gz
+Zwrócony format: text/html; charset=utf-8
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: vdr-plugin-wirbelscancontrol | URL: https://www.gen2vdr.de/wirbel/wirbelscancontrol/${PKG_NAME/-plugin/}-0.0.2.tgz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: vdr-plugin-dummydevice | URL: http://phivdr.dyndns.org/vdr/vdr-dummydevice/${PKG_NAME/-plugin/}-2.0.0.tgz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: serdisplib | URL: ${SOURCEFORGE_SRC}/serdisplib/serdisplib-2.02.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: cli | URL: https://github.com/docker/cli/archive/v$(get_pkg_version moby).tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: jdk-arm-zulu | URL: https://cdn.azul.com/zulu-embedded/bin/zulu${PKG_VERSION%%-*}-ca-jdk${PKG_VERSION##*-}-linux_aarch32hf.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: jdk-x86_64-zulu | URL: https://cdn.azul.com/zulu/bin/zulu${PKG_VERSION%%-*}-ca-jdk${PKG_VERSION##*-}-linux_x64.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: jdk-aarch64-zulu | URL: http://cdn.azul.com/zulu-embedded/bin/zulu${PKG_VERSION%%-*}-ca-jdk${PKG_VERSION##*-}-linux_aarch64.tar.gz
+---------------------------------------------------
+[BŁĄD 404] Pakiet: apache-ant
+Plik: packages/addons/addon-depends/jre-depends/apache-ant/package.mk
+Sprawdzany URL: https://downloads.apache.org/ant/binaries/apache-ant-1.10.15-bin.tar.xz
+Zwrócony format: text/html; charset=iso-8859-1
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: cxxtools
+Plik: packages/addons/addon-depends/cxxtools/package.mk
+Sprawdzany URL: http://www.tntnet.org/download/cxxtools-3.0.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: libid3tag
+Plik: packages/addons/addon-depends/libid3tag/package.mk
+Sprawdzany URL: ftp://ftp.mars.org/pub/mpeg/libid3tag-0.15.1b.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: libmtp | URL: ${SOURCEFORGE_SRC}/project/libmtp/libmtp/1.1.21/libmtp-1.1.21.tar.gz
+---------------------------------------------------
+[BŁĄD 405] Pakiet: evtest
+Plik: packages/addons/addon-depends/system-tools-depends/evtest/package.mk
+Sprawdzany URL: https://repo.or.cz/evtest.git/snapshot/evtest-1.35.tar.gz
+Zwrócony format: text/plain; charset=utf-8; format=fixed
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: lm_sensors | URL: https://github.com/groeck/lm-sensors/archive/V${PKG_VERSION//./-}.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: getscancodes | URL: ${SOURCEFORGE_SRC}/keytouch/getscancodes-1.0.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: file | URL: https://github.com/file/file/archive/FILE${PKG_VERSION/./_}.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: libstatgrab | URL: https://github.com/libstatgrab/libstatgrab/releases/download/LIBSTATGRAB_${PKG_VERSION//./_}/libstatgrab-0.92.1.tar.gz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: ncftp
+Plik: packages/addons/addon-depends/network-tools-depends/ncftp/package.mk
+Sprawdzany URL: ftp://ftp.ncftp.com/ncftp/ncftp-3.2.6-src.tar.xz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: RPi.GPIO | URL: https://files.pythonhosted.org/packages/source/${PKG_NAME:0:1}/RPi.GPIO/RPi.GPIO-0.7.1.tar.gz
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: gpiozero | URL: https://files.pythonhosted.org/packages/source/${PKG_NAME:0:1}/gpiozero/gpiozero-1.6.2.tar.gz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: lan951x-led-ctl
+Plik: packages/addons/addon-depends/rpi-tools-depends/lan951x-led-ctl/package.mk
+Sprawdzany URL: https://mockmoon-cybernetics.ch/cgi/cgit/lan951x-led-ctl.git/snapshot/lan951x-led-ctl-1.0.tar.xz
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: asio | URL: https://github.com/chriskohlhoff/asio/archive/asio-${PKG_VERSION//./-}.zip
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: alsa-plugins
+Plik: packages/addons/addon-depends/snapcast-depends/alsa-plugins/package.mk
+Sprawdzany URL: ftp://ftp.alsa-project.org/pub/plugins/alsa-plugins-1.2.7.1.tar.bz2
+Zwrócony format: BRAK_ODPOWIEDZI
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: qtbase | URL: http://download.qt.io/archive/qt/${PKG_VERSION%.*}/5.14.0/submodules/qtbase-everywhere-src-5.14.0.tar.xz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: mesa-demos
+Plik: packages/addons/addon-depends/multimedia-tools-depends/mesa-demos/package.mk
+Sprawdzany URL: ftp://ftp.freedesktop.org/pub/mesa/demos/mesa-demos-8.4.0.tar.bz2
+Zwrócony format: BRAK_ODPOWIEDZI
+---------------------------------------------------
+[BŁĄD 404] Pakiet: opencaster
+Plik: packages/addons/addon-depends/multimedia-tools-depends/opencaster/package.mk
+Sprawdzany URL: http://ftp.de.debian.org/debian/pool/main/o/opencaster/opencaster_3.2.2+dfsg.orig.tar.gz
+Zwrócony format: text/html; charset=iso-8859-1
+[OSTRZEŻENIE - ZŁOŻONA ZMIENNA] Pakiet: expat | URL: https://github.com/libexpat/libexpat/releases/download/R_${PKG_VERSION//./_}/expat-2.5.0.tar.xz
+---------------------------------------------------
+[TIMEOUT / SERWER LEŻY] Pakiet: xmlstarlet
+Plik: packages/textproc/xmlstarlet/package.mk
+Sprawdzany URL: http://netcologne.dl.sourceforge.net/project/xmlstar/xmlstarlet/1.6.1/xmlstarlet-1.6.1.tar.gz
+Zwrócony format: BRAK_ODPOWIEDZI
